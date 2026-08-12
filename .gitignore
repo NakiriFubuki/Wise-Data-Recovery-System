@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+venv/
+.venv/
+*.egg-info/
+
+# Build / packaging
+build/
+dist/
+build_exe/
+*.exe
+WiseDataRecovery.spec
+
+# App runtime & local test data
+wise_data/vault/
+wise_data/uploads/
+wise_data/backups/
+wise_data/_probe*.txt
+wise_data/_probe*.py
+wise_data/_shadow_ls.py
+wise_data/_shadow_ls.txt
+
+# Bundled ADB (auto-downloaded on first run)
+wise_data/platform-tools/
+wise_data/tools/
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+EXE/

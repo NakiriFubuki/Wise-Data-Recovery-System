@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="600" fill="url(#bg)"/>
+  <rect x="24" y="24" width="912" height="552" rx="16" fill="#0f172a" stroke="#1e293b" stroke-width="2"/>
+  <text x="48" y="72" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">=ñ Mobile ADB Scan</text>
+  <rect x="48" y="96" width="420" height="120" rx="12" fill="#0b1324" stroke="#22c55e" stroke-width="2"/>
+  <text x="72" y="132" fill="#86efac" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">Ï Connected: vivo Y31A</text>
+  <text x="72" y="158" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12">Android 5.1.1 · API 22 · Non-root</text>
+  <text x="72" y="184" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12">Serial: 256245b · Legacy shell mode</text>
+  <rect x="492" y="96" width="420" height="120" rx="12" fill="#0b1324" stroke="#334155"/>
+  <text x="516" y="132" fill="#93c5fd" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">Scan mode: Just Deleted</text>
+  <text x="516" y="158" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12">Hot Vault + imgcache carve + shadow orphans</text>
+  <text x="516" y="184" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12">Showing 12 deleted/orphan(s)</text>
+  <rect x="48" y="240" width="864" height="260" rx="12" fill="#0b1324" stroke="#334155"/>
+  <rect x="72" y="268" width="816" height="34" rx="6" fill="#172554"/>
+  <text x="88" y="290" fill="#dbeafe" font-family="Segoe UI, Arial, sans-serif" font-size="12">preview_carved_01.jpg · 128 KB · Partial · imgcache carve</text>
+  <rect x="72" y="310" width="816" height="34" rx="6" fill="#111827"/>
+  <text x="88" y="332" fill="#bbf7d0" font-family="Segoe UI, Arial, sans-serif" font-size="12">IMG_20180701.jpg · 2.0 MB · Excellent · Hot Vault</text>
+  <rect x="72" y="352" width="816" height="34" rx="6" fill="#111827"/>
+  <text x="88" y="374" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12">thumb_0042.jpg · 42 KB · Partial · .thumbnails</text>
+  <text x="480" y="560" fill="#64748b" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle">=ñ Mobile ADB Scan</text>
+</svg>

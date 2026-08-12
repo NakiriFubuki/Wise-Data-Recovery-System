@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600">
+  <defs>
+    <linearGradient id="shield" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#15803d"/>
+    </linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="600" fill="url(#bg)"/>
+  <rect x="24" y="24" width="912" height="552" rx="16" fill="#0f172a" stroke="#1e293b" stroke-width="2"/>
+  <text x="48" y="72" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">=á Hot Vault  Auto Protection</text>
+  <path d="M480 120 L560 150 L560 230 C560 290 520 330 480 350 C440 330 400 290 400 230 L400 150 Z" fill="url(#shield)" opacity="0.9"/>
+  <text x="480" y="220" fill="#ecfdf5" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="700" text-anchor="middle"></text>
+  <rect x="120" y="380" width="720" height="140" rx="12" fill="#052e16" stroke="#22c55e" stroke-width="2"/>
+  <text x="480" y="420" fill="#bbf7d0" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle">Vault synced · watching deletes for 10 minutes</text>
+  <text x="480" y="452" fill="#86efac" font-family="Segoe UI, Arial, sans-serif" font-size="13" text-anchor="middle">PC: HotVault\256245b\  +  Phone: .WiseDataShadow</text>
+  <text x="480" y="484" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12" text-anchor="middle">Delete now ’ full copy appears instantly in results</text>
+  <text x="480" y="560" fill="#64748b" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle">=á Hot Vault Protection</text>
+</svg>
