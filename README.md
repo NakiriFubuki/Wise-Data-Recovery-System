@@ -148,37 +148,37 @@ Wise-Data-Recovery-System/
 <table>
   <tr>
     <td align="center">
-      <img src="docs/screenshots/01-home.svg" alt="Home Dashboard" width="300"/><br/>
+      <img src="docs/screenshots/01-home.png" alt="Home Dashboard" width="300"/><br/>
       <b>🏠 Home Dashboard</b>
     </td>
     <td align="center">
-      <img src="docs/screenshots/02-pc-scan.svg" alt="PC Quick Scan" width="300"/><br/>
+      <img src="docs/screenshots/02-pc-scan.png" alt="PC Quick Scan" width="300"/><br/>
       <b>🖥️ PC Quick Scan</b>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img src="docs/screenshots/03-mobile-scan.svg" alt="Mobile ADB Scan" width="300"/><br/>
+      <img src="docs/screenshots/03-mobile-scan.png" alt="Mobile ADB Scan" width="300"/><br/>
       <b>📱 Mobile ADB Scan</b>
     </td>
     <td align="center">
-      <img src="docs/screenshots/04-hot-vault.svg" alt="Hot Vault Protection" width="300"/><br/>
+      <img src="docs/screenshots/04-hot-vault.png" alt="Hot Vault Protection" width="300"/><br/>
       <b>🛡️ Hot Vault Protection</b>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img src="docs/screenshots/05-preview-recover.svg" alt="Preview & Recover" width="300"/><br/>
+      <img src="docs/screenshots/05-preview-recover.png" alt="Preview & Recover" width="300"/><br/>
       <b>👁️ Preview & Recover</b>
     </td>
     <td align="center">
-      <img src="docs/screenshots/06-desktop-guard.svg" alt="Desktop Guard" width="300"/><br/>
+      <img src="docs/screenshots/06-desktop-guard.png" alt="Desktop Guard" width="300"/><br/>
       <b>🖱️ Desktop Guard</b>
     </td>
   </tr>
 </table>
 
-> 💡 Replace files in `docs/screenshots/` with real app screenshots anytime — keep the same filenames for README auto-update.
+> 💡 Replace PNG files in `docs/screenshots/` with real app screenshots anytime — keep the same filenames for README auto-update.
 
 ---
 
